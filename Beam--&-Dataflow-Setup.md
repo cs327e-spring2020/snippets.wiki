@@ -36,7 +36,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 `$ python -m ipykernel install --user --name beam_venv_kernel --display-name "Python (beam_venv)"` <br/>
 `$ jupyter kernelspec list` <br/>
 
-* Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
+Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
 
 `Available kernels: <br/>
   beam_venv_kernel    /home/jupyter/.local/share/jupyter/kernels/beam_venv_kernel <br/>
