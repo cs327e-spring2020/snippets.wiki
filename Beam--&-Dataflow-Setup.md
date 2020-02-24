@@ -43,12 +43,13 @@ Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
   `python2             /home/jupyter/beam_venv_dir/share/jupyter/kernels/python2` <br/>
   `python3             /usr/local/share/jupyter/kernels/python3` <br/>
 
-**8. Test your Apache Beam setup** by running the Wordcount example using the Direct Runner**
+**8. Test your Apache Beam setup** by running the Wordcount example using the Direct Runner: <br/>
    * `python -m apache_beam.examples.wordcount --output wordcount.out`
    * If you see any errors in stdout, stop and debug. 
    * Open `wordcount.out-00000-of-00001` and examine the output
 
-**9. Test your Dataflow setup** by running the Wordcount example using the Dataflow Runner: Replace `$PROJECT_ID` and `$BUCKET` with your project ID and bucket name. <br/>
+**9. Test your Dataflow setup** by running the Wordcount example using the Dataflow Runner: <br/>
+Replace `$PROJECT_ID` and `$BUCKET` with your project ID and bucket name. <br/>
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
