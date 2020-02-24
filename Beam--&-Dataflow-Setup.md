@@ -29,6 +29,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 `$ virtualenv -p python3 venv`  <br/> 
 `$ source venv/bin/activate` <br/> 
 `$ pip install apache-beam[gcp]` <br/> 
+`$ pip install apache-beam[interactive]` <br/> 
 
 **6. Install an ipykernel** by entering these commands in the terminal: <br/>
 `$ source venv/bin/activate` <br/> 
@@ -42,6 +43,8 @@ Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
   `beam_venv_kernel    /home/jupyter/.local/share/jupyter/kernels/beam_venv_kernel` <br/>
   `python2             /home/jupyter/beam_venv_dir/share/jupyter/kernels/python2` <br/>
   `python3             /usr/local/share/jupyter/kernels/python3` <br/>
+
+Note: To run a beam pipeline from a python notebook, choose the `beam_venv_kernel` kernel from the Kernel menu. <br/>
 
 **8. Test your Apache Beam setup** by running the Wordcount example using the Direct Runner: <br/>
    * `python -m apache_beam.examples.wordcount --output wordcount.out`
