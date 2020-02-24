@@ -30,7 +30,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 `$ source venv/bin/activate` <br/> 
 `$ pip install apache-beam[gcp]` <br/> 
 
-**6. Install an ipykernel by entering these commands in the terminal: 
+**6. Install an ipykernel** by entering these commands in the terminal: 
 `$ source venv/bin/activate` <br/> 
 `$ python -m pip install ipykernel` <br/>
 `$ python -m ipykernel install --user --name beam_venv_kernel --display-name "Python (beam_venv)"` <br/>
