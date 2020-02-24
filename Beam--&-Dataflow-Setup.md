@@ -38,10 +38,10 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 
 Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
 
-`Available kernels: <br/>
-  beam_venv_kernel    /home/jupyter/.local/share/jupyter/kernels/beam_venv_kernel <br/>
-  python2             /home/jupyter/beam_venv_dir/share/jupyter/kernels/python2 <br/>
-  python3             /usr/local/share/jupyter/kernels/python3` <br/>
+`Available kernels:` <br/>
+  `beam_venv_kernel    /home/jupyter/.local/share/jupyter/kernels/beam_venv_kernel` <br/>
+  `python2             /home/jupyter/beam_venv_dir/share/jupyter/kernels/python2` <br/>
+  `python3             /usr/local/share/jupyter/kernels/python3` <br/>
 
 **8. Test your Apache Beam setup** by running the Wordcount example using the Direct Runner**
    * `python -m apache_beam.examples.wordcount --output wordcount.out`
