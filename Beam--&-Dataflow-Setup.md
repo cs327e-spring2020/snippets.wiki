@@ -49,13 +49,13 @@ Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
    * Open `wordcount.out-00000-of-00001` and examine the output
 
 **9. Test your Dataflow setup** by running the Wordcount example using the Dataflow Runner: <br/>
-Replace `$PROJECT_ID` and `$BUCKET` with your project ID and bucket name. <br/>
+Replace `$PROJECT_ID` and `$BUCKET` with your project id and bucket name. <br/>
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
-     `--staging_location $BUCKET/staging \`<br/>
-     `--temp_location $BUCKET/temp \`<br/>
-     `--output $BUCKET/output`<br/> 
+     `--staging_location gs://$BUCKET/staging \`<br/>
+     `--temp_location gs://$BUCKET/temp \`<br/>
+     `--output gs://$BUCKET/output`<br/> 
    * Go to the Dataflow console, find the running job, and examine the job details. 
    * Open the GCS console, go to your bucket, open the 3 folders and view the contents of the files. 
    * If the wordcount job completed without errors, your Dataflow setup is complete. 
