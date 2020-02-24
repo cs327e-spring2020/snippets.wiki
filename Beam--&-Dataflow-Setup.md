@@ -23,7 +23,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 
 **4. Bring up a terminal window** by going to File -> New -> Terminal. 
 
-**5. Create a virtual environment and install apache beam** by entering these commands in the terminal:
+**5. Create a virtual environment and install apache beam** by entering these commands in the terminal:<br/> 
 
 `$ pip install --user virtualenv`  <br/> 
 `$ virtualenv -p python3 venv`  <br/> 
