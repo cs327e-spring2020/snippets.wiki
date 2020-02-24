@@ -11,7 +11,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
    * Location: us-central1 (Iowa)
    * Click Continue
    * Storage Class: Standard
-   * Clicl Create
+   * Click Create
    * Create 3 folders inside your bucket. Folder names: `staging`, `temp`, `output`
  
    Note:
