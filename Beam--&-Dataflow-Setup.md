@@ -48,7 +48,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
    * If you see any errors in stdout, stop and debug. 
    * Open `wordcount.out-00000-of-00001` and examine the output
 
-**9. Test your Dataflow setup** by running the Wordcount example using the Dataflow Runner: Replace $PROJECT_ID & $BUCKET with your project ID and bucket name. <br/>
+**9. Test your Dataflow setup** by running the Wordcount example using the Dataflow Runner: Replace `$PROJECT_ID` and `$BUCKET` with your project ID and bucket name. <br/>
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
