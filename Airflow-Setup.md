@@ -15,8 +15,9 @@ You should get `Airflow v1.10.10` from the last command. If that's the case, you
 
 ### Airflow Commands ###
 * Activate your virtual environment: `$ source venv/bin/activate`  <br/>
-* List your current dags: `$ airflow list_dags` <br/>
-* Test a specific task in a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
+* List current DAGs: `$ airflow list_dags` <br/>
+* List tasks for a DAG: `$ airflow list_tasks <dag> --tree` <br/>
+* Test a specific task of a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
 
 ### How to test a full DAG ###
 There are two methods of testing a full DAG: **1) from the command-line** and **2) from the UI**. <br/>
