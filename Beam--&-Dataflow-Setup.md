@@ -29,7 +29,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 `$ export PATH=$PATH:/home/jupyter/.local/bin` <br/> 
 `$ virtualenv -p python3 venv`  <br/> 
 `$ source venv/bin/activate` <br/> 
-`$ pip install apache-beam[gcp]` <br/> 
+`$ pip install apache-beam[gcp]==2.19.0` <br/> 
 `$ pip install apache-beam[interactive]` <br/> 
 
 **6. Install an ipykernel** by entering these commands in the terminal: <br/>
