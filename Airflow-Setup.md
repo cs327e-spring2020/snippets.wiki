@@ -20,7 +20,7 @@ You should get `Airflow v1.10.10` from the last command.
 * Test a specific task of a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
 * For example:  `$ airflow test tutorial print_date 2020-04-27` <br/>
 
-If the previous command succeeded, you're done with the basic setup. <br/>
+If you were able to successfully run `$ airflow list_dags`, you're done with the basic setup. <br/>
 
 ### How to run a DAG ###
 There are two methods of running a full DAG: **1) from the command-line** and **2) from the UI**. <br/>
