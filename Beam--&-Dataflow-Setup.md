@@ -26,7 +26,7 @@ This guide takes you through the steps of setting up your GCP environment for Ap
 **5. Create a virtual environment and install apache beam** by entering these commands in the terminal:<br/> 
 
 `$ pip install --user virtualenv`  <br/> 
-`$ export PATH=/home/jupyter/.local/bin` <br/> 
+`$ export PATH=$PATH:/home/jupyter/.local/bin` <br/> 
 `$ virtualenv -p python3 venv`  <br/> 
 `$ source venv/bin/activate` <br/> 
 `$ pip install apache-beam[gcp]` <br/> 
